@@ -1,0 +1,78 @@
+{
+  "name": "@aerovato/operator-codex",
+  "version": "0.6.1",
+  "description": "Operator Memory adapter for AGH: injects the Operator preamble as a context section and bundles the user/project setup skills.",
+  "type": "module",
+  "exports": "./index.mjs",
+  "main": "index.mjs",
+  "license": "BSD-3-Clause",
+  "author": "Aerovato Research",
+  "homepage": "https://github.com/aerovato/operator-memory#readme",
+  "bugs": {
+    "url": "https://github.com/aerovato/operator-memory/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aerovato/operator-memory.git",
+    "directory": "packages/codex"
+  },
+  "files": [
+    "index.mjs",
+    "skills",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agnes-plugin",
+    "memory",
+    "operator",
+    "context",
+    "skills"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=20"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills",
+          "hooks"
+        ],
+        "metadata": {
+          "displayName": "Operator Memory",
+          "summary": "Durable project and user context for agent-driven development, maintained by agents as readable Markdown.",
+          "description": "Renders the Operator Memory preamble with the external operator-helper CLI and injects it as a context section on every request, so new, continued and compacted contexts all see current project and user memory. Bundles the operator-user-init and operator-project-init skills that run the matching helper setup commands, and exposes an always-answering read-only status tool. Requires the @aerovato/operator-helper CLI; while it is missing the hook injects a readable notice and the session continues.",
+          "locales": {
+            "zh-CN": {
+              "displayName": "Operator Memory",
+              "summary": "以可读 Markdown 维护的项目与用户长期记忆，由智能体自行更新。",
+              "description": "通过外部 operator-helper 命令行渲染 Operator 前置提示，并作为上下文段注入每次请求，使新会话、续接会话与压缩后的会话都能看到最新的项目与用户记忆。内置 operator-user-init 与 operator-project-init 两个技能，分别执行对应的初始化命令；另提供始终可用的只读状态工具。需要 @aerovato/operator-helper；缺失时注入可读提示并继续会话。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "Operator Memory",
+      "summary": "Durable project and user context for agent-driven development, maintained by agents as readable Markdown.",
+      "description": "Injects the Operator Memory preamble as a context section through the external operator-helper CLI, bundles the user/project setup skills, and exposes a read-only Helper status tool.",
+      "locales": {
+        "zh-CN": {
+          "displayName": "Operator Memory",
+          "summary": "以可读 Markdown 维护的项目与用户长期记忆，由智能体自行更新。",
+          "description": "通过外部 operator-helper 命令行把 Operator 前置提示注入为上下文段，内置用户/项目初始化技能，并提供只读的 Helper 状态工具。"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Operator: Initialize/Modify User Partition"
+policy:
+  allow_implicit_invocation: false

@@ -1,8 +1,10 @@
 {
   "managedBy": "agh-plugin-factory",
-  "phase": "initializing",
   "packageName": "@aerovato/operator-codex",
+  "version": "0.6.1",
   "canonicalId": "npm:@aerovato/operator-codex@0.6.1",
+  "originRepo": "aerovato/operator-memory",
   "sourceDigest": "sha256:41033251dd975a1ba317fe455e4c1783ea1e0fe88903e60882f086c3b08ac977",
-  "candidateDigest": "sha256:d3f1464bed1c634c5f256b85e0d5d348117a8a456e248902edda69d65cffe1d8"
+  "candidateDigest": "sha256:d3f1464bed1c634c5f256b85e0d5d348117a8a456e248902edda69d65cffe1d8",
+  "updatedAt": "2026-12-22T21:31:58.655Z"
 }
